@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://harshalpathak97.github.io/plus15/sitemap.xml
