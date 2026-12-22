@@ -1,6 +1,6 @@
 {
-  "_readme": "Plus 15 closures that routing must respect. Transcribed from the 'Plus 15 construction & closure alerts' table on calgary.ca/plus15. Dates are Calgary local dates; 'end' is exclusive. With 'endIsEstimate' the closure stays in force past 'end' until the City drops it from the table and it is removed here. 'targets.buildings' closes every bridge connected to that building. Refresh: re-read the City table, update this file, set 'retrieved', run tool/build_site.py. See docs/routing.md.",
-  "retrieved": "2026-12-21",
+  "_readme": "Plus 15 closures that routing must respect. Transcribed from the 'Plus 15 construction & closure alerts' table on calgary.ca/plus15. Dates are Calgary local dates; 'end' is exclusive. With 'endIsEstimate' the closure stays in force past 'end' until the City drops it from the table and it is removed here. 'targets.buildings' closes every bridge connected to that building. Refresh: re-read the City table, update this file, set 'retrieved' and merge. See docs/routing.md.",
+  "retrieved": "2026-12-22",
   "sourceUrl": "https://www.calgary.ca/plus15",
   "closures": [
     {
@@ -14,7 +14,7 @@
       "reason": "Suncor Building Revitalization Project",
       "cityText": "Plus 15 bridge between Suncor Energy Centre and Hanover Building — Closed — Opens March 2027",
       "sourceUrl": "https://www.calgary.ca/plus15",
-      "retrieved": "2026-12-21"
+      "retrieved": "2026-12-22"
     },
     {
       "id": "place-800",
@@ -27,7 +27,7 @@
       "reason": "Building Revitalization Project",
       "cityText": "Plus 15 Bridges Connected to Place 800 — Closed — Opens December 2026",
       "sourceUrl": "https://www.calgary.ca/plus15",
-      "retrieved": "2026-12-21"
+      "retrieved": "2026-12-22"
     }
   ]
 }
